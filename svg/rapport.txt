@@ -1,0 +1,73 @@
+Media77 : Media77-Regular.otf
+Fedra Sans : FedraSansStd-Book.otf
+Parmigiano Serif : ParmigianoTextStd-Regular.otf
+Moderne : ModerneLL-Regular.otf
+Arnhem : Arnhem-Normal.otf
+Antique Legacy : Antique-Legacy-Regular.otf
+Allegra : NNAllegraSTD-Regular.otf
+Fraunces : Fraunces[SOFT,WONK,opsz,wght].ttf
+Literata : Literata-Italic[opsz,wght].woff2
+  ATTENTION Literata : seul l'italique a été trouvé
+Atlas Grotesk : AtlasGrotesk-Regular.otf
+Practice : Practice-Regular.otf
+English 111 : English111 Vivace BT.ttf
+Ludwig : Ludwig-Normal.otf
+Bradford : BradfordLL-Regular.otf
+Founders Grotesk : FoundersGrotesk-Regular.otf
+Custodia : Custodia-Normal.otf
+Alverata : Alverata-Regular.otf
+Ping : PingL-Regular.otf
+Didot Modern : NNDidotModern-Regular.otf
+Unica77 : Unica77LL-Regular.otf
+Atlantique Miami : AtlantiqueMiamiVAR-Roman.ttf
+Aloha : Aloha-VF.ttf
+Glypha : GlyphaLTStd.otf
+Breeze Sans : BreezeSans-Regular_20150728.ttf
+Heldane : HeldaneText-Regular.otf
+Artex : Artex-Regular.otf
+Gradot : Gradot regular.otf
+OCR F : OCRF-Regular.otf
+Clarendon Graphic : Clarendon-Graphic-Regular.otf
+NovemberL : NovemberNormalLVariable.ttf
+November Slab : NovemberSlabStd-Regular.otf
+Dominicale : Dominicale-Alpha.otf
+Hermes : Hermes-Regular.otf
+The Sans : TheSans-5_Plain.otf
+The Serif : TheSerif-5_Plain.otf
+The Mix : TheMix-5_Plain.otf
+The Mix Mono : TheMixMono-W5Regular.otf
+The AntiquaB : TheAntiquaB-W5Plain.otf
+Ibarra Real Nova : IbarraRealNova-Regular.ttf
+Publico Text : PublicoText-Roman.otf
+Tiina : TiinaPro-Normal.otf
+Fira : FiraSans-Regular.otf
+Cooper Hewitt : CooperHewitt-Book.otf
+Apax : Apax-Regular.otf
+Space Mono : SpaceMono-Regular.ttf
+IBM Plex Sans : IBMPlexSans-Regular.otf
+IBM Plex Serif : IBMPlexSerif-Regular.otf
+IBM Plex Mono : IBMPlexMono-Regular.otf
+Spectral : Spectral-Regular.otf
+Geograph : Geograph-Regular.otf
+Red Hat Display : RedHatDisplayVF[wght].ttf
+Red Hat Text : RedHatTextVF[wght].ttf
+Red Hat Mono : RedHatMonoVF[wght].ttf
+Alaska : Alaska-VF.ttf
+Supreme : SupremeLL-Regular.otf
+Ruder Plakat : RuderPlakatLLVIP.ttf
+Akzidenz Grotesk Next : AkzidenkGrotesk Regular.otf
+Egyptienne F : EgyptienneFLTStd-Roman.otf
+Johnston : JohnstonITCStd-Medium.otf
+Lapture : Lapture-Regular.otf
+Monaako : Monaako-Script.otf
+Infini : infini-regular.otf
+Millionaire : Millionaire-Roman.otf
+Alpaga : Alpaga-VF.ttf
+Fleischmann : F063X13T.otf
+Estuary : EP24X13T.otf
+Stardust : Stardust-VF.ttf
+Newsreader : NewsreaderText-Regular.ttf
+Antarctica : Antarctica-VF.ttf
+Baikal : Baikal-VF.ttf
+Amazonia : Amazonia-VF.ttf
+71 fontes sur 71 traitées
